@@ -31,6 +31,7 @@ else:
     print("The number is not a palindrome")
 ```
 ## Output
+
 **Test Case 1:**
 ```
 Enter a number: 121
@@ -41,6 +42,10 @@ The number is a palindrome
 ```
 Enter a number: 123
 The number is not a palindrome
+```
 
 ## Result
 Thus, the Python program to check whether a given number is a palindrome using a `while` loop was written and executed successfully, and the output was verified.
+
+
+
